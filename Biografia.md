@@ -44,3 +44,10 @@ O estilo de Uematsu mistura elementos de:
 - Música folk
 
 Ele é conhecido por criar trilhas que vão do épico ao melódico, sempre ajustando a música ao tom e à atmosfera dos jogos.
+
+## Referencias
+
+https://finalfantasy.fandom.com/pt-br/wiki/Nobuo_Uematsu <br>
+https://www.imdb.com/name/nm0879965/ <br>
+https://chronotrigger.fandom.com/pt-br/wiki/Nobuo_Uematsu <br>
+https://youtu.be/1W4Q099XpJ8?si=HT4eUX-iJJAxWNSu <br>
