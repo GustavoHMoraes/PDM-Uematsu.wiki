@@ -1,6 +1,6 @@
 ## Diagrama de classes
 <img src="https://github.com/GustavoHMoraes/PDM-Uematsu/blob/main/img/PDMUematsu.drawio.png" width="650"><br>
-###Trabalho
+### Trabalho
 Armazena atributos relacionados a todos os trabalhos de Nobuo Uematsu, incluindo a empresa em que ele trabalhou, os jogos nos quais esteve envolvido e sua participação em cada um. Todas as informações são exibidas em uma única tela.<br>
 ### Musica
 Contém as músicas mais famosas de Nobuo Uematsu, com atributos que permitem ao usuário visualizar a capa da música, ouvir o áudio e ver o nome da faixa. O áudio pode ser reproduzido e pausado.<br>
